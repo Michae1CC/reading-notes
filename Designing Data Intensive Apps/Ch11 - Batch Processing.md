@@ -1,0 +1,2 @@
+
+- Batch Processing Jobs - Running a bigger computation or process larger amounts of data than you can do in an interactive request. The systems that handle these are sometimes referred to as _offline systems_
